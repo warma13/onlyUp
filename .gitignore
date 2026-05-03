@@ -14,6 +14,9 @@ schemas/
 lua-tools/
 .emmylua/
 
+# 项目配置
+.project/
+
 # AI/编辑器配置
 .agent/
 .claude/
