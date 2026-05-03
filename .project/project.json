@@ -1,0 +1,35 @@
+{
+  "$schema": "../schemas/project.schema.json",
+  "project_id": "p_rs4d",
+  "author": {
+    "id": "1564171575"
+  },
+  "entry": "main.lua",
+  "version": "1.0.2",
+  "taptap_publish": {
+    "title": "攀爬动物",
+    "description": "多人在线攀爬竞技游戏，选择你喜欢的动物角色，向上攀爬挑战极限！",
+    "category": "casual",
+    "developer_id": 245098,
+    "screen_orientation": "landscape",
+    "collection_type": "sce",
+    "trial_note": "<developer's note>",
+    "app_platforms": "1,2",
+    "app_id": 851640,
+    "miniapp_id": "tapmcjtdxkhrnzvq3h"
+  },
+  "assets": {
+    "icon": "",
+    "screenshots": [],
+    "promotional_image": ""
+  },
+  "entry@client": "main.lua",
+  "entry@server": "main.lua",
+  "test_qrcode": {
+    "url": "https://tapcode-sce.spark.xd.com/qrcode/p_rs4d_1777697976553.png",
+    "generated_at": "2026-05-02T04:59:36.658Z"
+  },
+  "metadata": {
+    "updated_at": "2026-05-02T04:59:36.658Z"
+  }
+}

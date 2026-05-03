@@ -1,0 +1,32 @@
+# 构建产物
+.build/
+dist/
+
+# 临时文件
+.tmp/
+
+# 引擎内部（只读/非用户代码）
+engine-docs/
+examples/
+templates/
+urhox-libs/
+schemas/
+lua-tools/
+.emmylua/
+
+# AI/编辑器配置
+.agent/
+.claude/
+.cli/
+
+# 日志
+logs/
+
+# 元数据文件
+*.meta
+
+# LSP 配置
+.luarc.json
+
+# 克隆的空仓库
+onlyUp/

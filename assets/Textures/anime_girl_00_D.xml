@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<texture>
+	<srgb enable="true" />
+	<quality low="0" />
+	<filter mode="trilinear" />
+	<platform name="windows">
+		<compress format="BC7" />
+	</platform>
+	<platform name="android">
+		<compress format="ASTC_4X4" />
+	</platform>
+	<platform name="ios">
+		<compress format="ASTC_4X4" />
+	</platform>
+	<platform name="web">
+		<compress format="NONE" />
+	</platform>
+</texture>
